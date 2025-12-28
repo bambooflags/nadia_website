@@ -1,0 +1,15 @@
+# robots.txt for Nadzieja Hajduczenia - Tour Guide Website
+# https://YOUR-DOMAIN.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+
+# Crawl-delay (optional, be nice to servers)
+Crawl-delay: 1
+
+# Block access to admin or private directories if any exist
+# Disallow: /admin/
+# Disallow: /private/
