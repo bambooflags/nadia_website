@@ -17,6 +17,31 @@ if (mobileMenuBtn && navLinks) {
     });
 }
 
+// Language switcher toggle
+const langSwitcher = document.querySelector('.lang-switcher');
+const langSwitcherBtn = document.querySelector('.lang-switcher-btn');
+
+if (langSwitcher && langSwitcherBtn) {
+    langSwitcherBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        langSwitcher.classList.toggle('open');
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!langSwitcher.contains(e.target)) {
+            langSwitcher.classList.remove('open');
+        }
+    });
+
+    // Close dropdown when pressing Escape
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            langSwitcher.classList.remove('open');
+        }
+    });
+}
+
 // Navbar background on scroll
 const navbar = document.querySelector('.navbar');
 
