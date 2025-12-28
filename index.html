@@ -129,6 +129,14 @@
             }
         }
     </style>
+    <script>
+        (function() {
+            const supportedLangs = ['en', 'de', 'pl', 'ru', 'uk'];
+            const browserLang = (navigator.language || navigator.userLanguage || 'en').slice(0, 2).toLowerCase();
+            const targetLang = supportedLangs.includes(browserLang) ? browserLang : 'en';
+            window.location.replace(targetLang + '/');
+        })();
+    </script>
 </head>
 <body>
     <div class="language-selector-page">
