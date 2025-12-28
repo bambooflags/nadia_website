@@ -71,27 +71,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Form submission handler (placeholder)
-const contactForm = document.querySelector('.contact-form');
-
-if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-
-        // Get form data
-        const formData = new FormData(contactForm);
-        const data = Object.fromEntries(formData);
-
-        // Placeholder: Log form data
-        console.log('Form submitted:', data);
-
-        // Show success message (placeholder)
-        alert('Thank you for your inquiry! Nadia will get back to you soon.');
-
-        // Reset form
-        contactForm.reset();
-    });
-}
+// Form is handled by FormSubmit.co - no JavaScript handler needed
 
 // Animate elements on scroll
 const observerOptions = {
